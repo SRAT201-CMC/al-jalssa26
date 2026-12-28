@@ -1,0 +1,6 @@
+{
+  "name": "طاولة الجلسة",
+  "description": "لعبة جماعية محلية عبر الواي فاي للأصدقاء حول طاولة مغربية مع أسئلة ثقافية ورياضية وسياسية وفلسفية ومغربية، وأوراق عقاب يختارها الفائز للخاسر مع تأثيرات صوتية ممتعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
